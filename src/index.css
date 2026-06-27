@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
+  body {
+    @apply bg-bg-primary text-text-primary font-sans antialiased selection:bg-primary selection:text-white;
+  }
+
+  /* Custom glassmorphism scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-bg-elevated rounded-full border border-bg-tertiary hover:bg-text-tertiary transition-colors duration-200;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Tab context color classes for dynamic styles */
+.context-border-coding { border-color: theme('colors.context.coding'); }
+.context-border-research { border-color: theme('colors.context.research'); }
+.context-border-shopping { border-color: theme('colors.context.shopping'); }
+.context-border-entertainment { border-color: theme('colors.context.entertainment'); }
+.context-border-education { border-color: theme('colors.context.education'); }
+.context-border-productivity { border-color: theme('colors.context.productivity'); }
+.context-border-social { border-color: theme('colors.context.social'); }
+.context-border-news { border-color: theme('colors.context.news'); }
+.context-border-finance { border-color: theme('colors.context.finance'); }
+
+.context-bg-coding { background-color: theme('colors.context.coding'); }
+.context-bg-research { background-color: theme('colors.context.research'); }
+.context-bg-shopping { background-color: theme('colors.context.shopping'); }
+.context-bg-entertainment { background-color: theme('colors.context.entertainment'); }
+.context-bg-education { background-color: theme('colors.context.education'); }
+.context-bg-productivity { background-color: theme('colors.context.productivity'); }
+.context-bg-social { background-color: theme('colors.context.social'); }
+.context-bg-news { background-color: theme('colors.context.news'); }
+.context-bg-finance { background-color: theme('colors.context.finance'); }
